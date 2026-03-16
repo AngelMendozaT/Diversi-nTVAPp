@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NTV App</string>
+    <string name="player">Reproductor</string>
+    <string name="settings">Configuración</string>
+    <string name="playlists">Listas de Reproducción</string>
+    <string name="search_channels">Buscar canales…</string>
+    <string name="no_channels">No hay canales.\nAgrega una lista M3U en Configuración.</string>
+    <string name="loading">Cargando canales…</string>
+    <string name="all_groups">Todos los grupos</string>
+    <string name="favorites">Favoritos</string>
+    <string name="add_playlist">Agregar lista</string>
+    <string name="playlist_name">Nombre de la lista</string>
+    <string name="playlist_url">URL de la lista (M3U)</string>
+    <string name="cancel">Cancelar</string>
+    <string name="save">Guardar</string>
+    <string name="delete">Eliminar</string>
+    <string name="refresh">Actualizar</string>
+    <string name="no_playlists">No hay listas configuradas</string>
+    <string name="add_first_playlist">Agregar primera lista</string>
+    <string name="channel_count">%d canales</string>
+    <string name="error_loading">Error al cargar</string>
+    <string name="retry">Reintentar</string>
+    <string name="pip_mode">Modo PiP</string>
+    <string name="fullscreen">Pantalla completa</string>
+    <string name="exit_fullscreen">Salir de pantalla completa</string>
+    <string name="volume">Volumen</string>
+    <string name="brightness">Brillo</string>
+    <string name="channel_info">Información del canal</string>
+</resources>
